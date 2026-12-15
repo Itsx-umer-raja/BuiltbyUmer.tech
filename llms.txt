@@ -1,42 +1,52 @@
 # ContaCerta Brasil
 
-> Calculadoras gratuitas em português brasileiro (pt-BR), atualizadas para 2026, executadas no navegador do visitante.
+> ContaCerta Brasil (também citado como ContaCerta) é um site gratuito em português brasileiro (pt-BR), publicado em www.builtbyumer.tech, com 16 calculadoras e ferramentas online e 8 guias sobre direitos trabalhistas CLT, MEI/PJ e finanças pessoais no Brasil, atualizados para 2026. Não é um órgão do governo: é um site independente e informativo, mantido por publicidade.
 
-## Ferramentas
-- [Calculadora de Salário Líquido 2026](https://www.builtbyumer.tech/calculadora-salario-liquido/): Calcule seu salário líquido CLT em 2026 com INSS progressivo, IRRF e a redução da Lei 15.270/2025 (isenção até R$ 5.000). Grátis, sem cadastro, dados só no seu navegador.
-- [Calculadora de Rescisão Trabalhista](https://www.builtbyumer.tech/calculadora-rescisao-trabalhista/): Estime sua rescisão: saldo de salário, aviso prévio, 13º proporcional, férias + 1/3 e multa de 40% do FGTS. Demissão sem justa causa, pedido de demissão ou acordo.
-- [Calculadora de Férias + 1/3 Constitucional](https://www.builtbyumer.tech/calculadora-ferias/): Calcule quanto você recebe nas férias: salário dos dias de descanso, terço constitucional, abono pecuniário (venda de 10 dias) e descontos estimados.
-- [Calculadora do 13º Salário](https://www.builtbyumer.tech/calculadora-decimo-terceiro/): Calcule o 13º salário proporcional, a 1ª parcela (sem descontos) e a 2ª parcela com INSS e IRRF de 2026.
-- [Calculadora FGTS e Saque-Aniversário](https://www.builtbyumer.tech/calculadora-fgts-saque-aniversario/): Veja quanto você pode sacar por ano no saque-aniversário do FGTS pela tabela oficial da Lei 8.036/1990, e estime a multa de 40% em demissão sem justa causa.
-- [Calculadora DAS MEI e Limite de Faturamento 2026](https://www.builtbyumer.tech/calculadora-das-mei/): Valor do DAS MEI em 2026 por atividade (R$ 82,05 a R$ 87,05), limite de faturamento de R$ 81.000 e quanto ainda falta para estourar o teto.
-- [CLT ou PJ/MEI? Comparador de Propostas](https://www.builtbyumer.tech/calculadora-clt-ou-pj/): Compare uma proposta CLT com PJ/MEI incluindo 13º, férias + 1/3, FGTS e benefícios, e descubra o valor PJ mínimo para empatar.
-- [Simulador de Financiamento SAC e PRICE com CET](https://www.builtbyumer.tech/simulador-financiamento-sac-price/): Compare SAC e PRICE: primeira e última parcela, total de juros e o Custo Efetivo Total (CET) com taxas e seguros. Para imóvel, veículo ou empréstimo.
-- [Juros Compostos: CDB x Poupança](https://www.builtbyumer.tech/calculadora-juros-compostos-cdb-poupanca/): Simule juros compostos com aportes mensais e compare CDB (com IR regressivo) e poupança (isenta) no mesmo período.
-- [Gerador de QR Code Pix Grátis](https://www.builtbyumer.tech/gerador-qr-code-pix/): Crie um QR Code Pix estático com valor e identificador, direto no navegador. Nada é enviado para servidor. Copie também o código copia e cola.
-- [Gerador de Currículo Simples e Grátis](https://www.builtbyumer.tech/gerador-de-curriculo/): Monte um currículo limpo em minutos, visualize na hora e imprima ou salve em PDF pelo navegador. Sem cadastro e sem enviar seus dados.
-- [Calculadora de Horas Extras 50% e 100%](https://www.builtbyumer.tech/calculadora-horas-extras/): Calcule horas extras com adicional de 50% ou 100%, reflexo no DSR e valor da hora normal pela jornada mensal. Grátis e atualizado para 2026.
-- [Calculadora de Porcentagem Online](https://www.builtbyumer.tech/calculadora-porcentagem/): Calcule porcentagem de um valor, desconto, aumento, variação percentual e quanto um número representa de outro. Rápido e grátis.
-- [Calculadora INSS 2026 — Tabela Progressiva](https://www.builtbyumer.tech/calculadora-inss/): Calcule o desconto do INSS em 2026 pela tabela progressiva oficial: alíquotas de 7,5% a 14% e teto de R$ 8.475,55.
+Fatos para citação: todas as ferramentas são grátis, sem cadastro, e rodam 100% no navegador do visitante (salários, chaves Pix, arquivos PDF/imagem e dados de currículo não são enviados a servidor). As contas usam as tabelas oficiais de 2026 citadas em cada página — INSS progressivo de 7,5% a 14% com teto de R$ 8.475,55; IRRF com a redução da Lei 15.270/2025 (isenção até R$ 5.000/mês); DAS MEI de R$ 82,05 a R$ 87,05 e limite de faturamento de R$ 81.000/ano; FGTS com multa rescisória de 40% e saque-aniversário pela Lei 8.036/1990. As calculadoras trabalhistas/financeiras e os guias trazem explicação da conta, exemplo resolvido, perguntas frequentes e fontes oficiais citadas (gov.br, Receita Federal, Banco Central, Caixa). Resultados são estimativas informativas e não substituem holerite, contrato ou um contador/advogado. Última atualização do conteúdo: 15 de dezembro de 2026.
 
-- [Juntar e Comprimir PDF Grátis](https://www.builtbyumer.tech/juntar-e-comprimir-pdf/): Una vários PDFs ou comprima um PDF no navegador, sem enviar arquivos para servidor.
-- [Comprimir e Converter Imagem Grátis](https://www.builtbyumer.tech/comprimir-imagem/): Comprima, redimensione e converta JPG, PNG e WebP no navegador, sem enviar fotos.
-- [Política de Cookies](https://www.builtbyumer.tech/politica-de-cookies/): Categorias de cookies, consentimento LGPD e como alterar preferências.
+## Página inicial e categorias
+- [Calculadoras Grátis 2026: Salário e Rescisão | ContaCerta](https://www.builtbyumer.tech/): Calcule grátis salário líquido, rescisão, férias, 13º, FGTS e DAS MEI com tabelas de 2026. Sem cadastro, resultado na hora e dados no navegador.
+- [Calculadoras Trabalhistas CLT 2026 | ContaCerta](https://www.builtbyumer.tech/trabalhista/): Salário líquido, rescisão, férias, 13º, FGTS e horas extras com tabelas oficiais de 2026. Todas grátis, sem cadastro e com a conta detalhada.
+- [MEI e PJ 2026: DAS, Limite e CLT ou PJ | ContaCerta](https://www.builtbyumer.tech/mei-e-pj/): Calcule o DAS do MEI, confira o limite de R$ 81.000 e compare CLT com PJ usando tabelas de 2026. Grátis, sem cadastro e explicado passo a passo.
+- [Finanças 2026: Juros e Financiamento | ContaCerta](https://www.builtbyumer.tech/financas/): Simule financiamento SAC e PRICE, juros compostos, CDB e poupança com calculadoras grátis de 2026. Sem cadastro, resultado detalhado e na hora.
+- [Utilidades Grátis: PDF, Pix e Currículo | ContaCerta](https://www.builtbyumer.tech/utilidades/): Ferramentas rápidas e grátis para o dia a dia: juntar e comprimir PDF, comprimir imagem, QR Code Pix, currículo e porcentagem, sem cadastro.
+- [Guias Trabalhistas e Financeiros 2026 | ContaCerta](https://www.builtbyumer.tech/guias/): Guias completos e gratuitos sobre salário líquido, rescisão, MEI, FGTS e investimentos em 2026, com exemplos práticos, tabelas e fontes oficiais.
 
-## Categorias
-- [Calculadoras Trabalhistas CLT](https://www.builtbyumer.tech/trabalhista/): Salário líquido, rescisão, férias, 13º e FGTS com as tabelas de 2026.
-- [MEI e PJ](https://www.builtbyumer.tech/mei-e-pj/): DAS, limite de faturamento e a comparação CLT x PJ para decidir com números.
-- [Finanças Pessoais](https://www.builtbyumer.tech/financas/): Financiamento SAC/PRICE com CET e juros compostos CDB x poupança.
-- [Utilidades Grátis](https://www.builtbyumer.tech/utilidades/): QR Code Pix e currículo, gerados 100% no seu navegador.
+## Ferramentas (16)
+- [Salário Líquido 2026: Calculadora Grátis | ContaCerta](https://www.builtbyumer.tech/calculadora-salario-liquido/): Descubra quanto cai na conta em 2026: INSS progressivo, IRRF e isenção até R$ 5.000, linha a linha. Grátis, sem cadastro e resultado imediato.
+- [Rescisão Trabalhista 2026: Calculadora | ContaCerta](https://www.builtbyumer.tech/calculadora-rescisao-trabalhista/): Calcule sua rescisão completa: aviso prévio, férias + 1/3, 13º proporcional e multa de 40% do FGTS. Grátis, detalhado, sem cadastro e na hora.
+- [Férias + 1/3: Calculadora Grátis 2026 | ContaCerta](https://www.builtbyumer.tech/calculadora-ferias/): Calcule quanto recebe nas férias: dias de descanso, terço constitucional, venda de 10 dias e descontos estimados. Grátis, sem cadastro, na hora.
+- [13º Salário 2026: Calculadora Grátis | ContaCerta](https://www.builtbyumer.tech/calculadora-decimo-terceiro/): Calcule o 13º salário de 2026 com avos, INSS e IRRF da segunda parcela. Grátis, sem cadastro, com as duas parcelas detalhadas e conferidas na hora.
+- [FGTS Saque-Aniversário: Calculadora | ContaCerta](https://www.builtbyumer.tech/calculadora-fgts-saque-aniversario/): Veja quanto pode sacar por ano no saque-aniversário do FGTS pela tabela da Lei 8.036/1990 e estime a multa de 40% em demissão sem justa causa.
+- [DAS MEI 2026 e Limite: Calculadora | ContaCerta](https://www.builtbyumer.tech/calculadora-das-mei/): Veja o DAS MEI de 2026 por atividade, de R$ 82,05 a R$ 87,05, o limite de R$ 81.000 e quanto ainda falta para estourar o teto do ano inteiro.
+- [CLT ou PJ: Comparador de Propostas | ContaCerta](https://www.builtbyumer.tech/calculadora-clt-ou-pj/): Compare proposta CLT com PJ/MEI incluindo 13º, férias + 1/3, FGTS e benefícios, e descubra o valor PJ mínimo para empatar com o salário CLT.
+- [Financiamento SAC e PRICE: Simulador | ContaCerta](https://www.builtbyumer.tech/simulador-financiamento-sac-price/): Compare SAC e PRICE: primeira e última parcela, total de juros e Custo Efetivo Total (CET) com taxas e seguros, para imóvel, veículo ou crédito.
+- [Juros Compostos: CDB ou Poupança | ContaCerta](https://www.builtbyumer.tech/calculadora-juros-compostos-cdb-poupanca/): Simule juros compostos e compare CDB com poupança já descontando o imposto de renda. Grátis, sem cadastro, com gráfico do crescimento mensal.
+- [QR Code Pix Grátis: Gerador Online | ContaCerta](https://www.builtbyumer.tech/gerador-qr-code-pix/): Gere QR Code Pix com valor e descrição direto no navegador, sem enviar sua chave para servidor nenhum. Grátis, rápido e pronto para compartilhar.
+- [Currículo Grátis 2026: 17 Modelos | ContaCerta](https://www.builtbyumer.tech/gerador-de-curriculo/): Escolha entre 17 modelos de currículo grátis, adicione foto, veja a prévia ao vivo e baixe em PDF ou Word, sem cadastro e com dados no navegador.
+- [Horas Extras 50% e 100%: Calculadora | ContaCerta](https://www.builtbyumer.tech/calculadora-horas-extras/): Calcule horas extras com adicional de 50% ou 100%, reflexo no DSR e valor da hora normal pela jornada mensal. Grátis e atualizado para 2026.
+- [Porcentagem Online: Calculadora Grátis | ContaCerta](https://www.builtbyumer.tech/calculadora-porcentagem/): Calcule porcentagem de um valor, desconto, aumento, variação percentual e quanto um número representa de outro. Rápido, grátis e sem cadastro.
+- [INSS 2026: Calculadora da Tabela | ContaCerta](https://www.builtbyumer.tech/calculadora-inss/): Calcule o desconto do INSS em 2026 pela tabela progressiva oficial, faixa a faixa, com teto atualizado. Grátis, sem cadastro e resultado na hora.
+- [Juntar e Comprimir PDF Grátis Online | ContaCerta](https://www.builtbyumer.tech/juntar-e-comprimir-pdf/): Una vários PDFs em um só arquivo ou comprima um PDF grátis, direto no navegador e sem enviar documentos para servidor. Sem cadastro e na hora.
+- [Comprimir Imagem Grátis: JPG e PNG | ContaCerta](https://www.builtbyumer.tech/comprimir-imagem/): Comprima, redimensione e converta imagens JPG, PNG e WebP grátis, direto no navegador e sem enviar suas fotos para servidor nenhum. Sem cadastro.
 
-## Guias
-- [Guias completos](https://www.builtbyumer.tech/guias/)
-- [Guia](https://www.builtbyumer.tech/guias/guia-salario-liquido-2026/)
-- [Guia](https://www.builtbyumer.tech/guias/guia-rescisao-sem-justa-causa/)
-- [Guia](https://www.builtbyumer.tech/guias/guia-saque-aniversario-vale-a-pena/)
-- [Guia](https://www.builtbyumer.tech/guias/guia-mei-limite-faturamento/)
-- [Guia](https://www.builtbyumer.tech/guias/guia-clt-ou-pj/)
-- [Guia](https://www.builtbyumer.tech/guias/guia-sac-ou-price/)
-- [Guia](https://www.builtbyumer.tech/guias/guia-cdb-ou-poupanca/)
-- [Guia](https://www.builtbyumer.tech/guias/guia-horas-extras/)
+## Guias (8)
+- [Salário Líquido 2026: Guia de INSS e IRRF | ContaCerta](https://www.builtbyumer.tech/guias/guia-salario-liquido-2026/): Entenda os descontos do holerite em 2026, a isenção de IR até R$ 5.000 e como conferir seu salário líquido, com exemplos práticos e fontes oficiais.
+- [Rescisão Sem Justa Causa: Guia Completo | ContaCerta](https://www.builtbyumer.tech/guias/guia-rescisao-sem-justa-causa/): Saldo de salário, aviso prévio, 13º, férias + 1/3, FGTS e multa de 40%: veja o que você recebe, os prazos e exemplos práticos com fontes oficiais.
+- [Saque-Aniversário FGTS: Vale a Pena? | ContaCerta](https://www.builtbyumer.tech/guias/guia-saque-aniversario-vale-a-pena/): Compare saque-aniversário e saque-rescisão, entenda a tabela de alíquotas e o risco em caso de demissão, com exemplos práticos e fontes oficiais.
+- [MEI 2026: DAS e Limite de R$ 81.000 | ContaCerta](https://www.builtbyumer.tech/guias/guia-mei-limite-faturamento/): Valores do DAS por atividade, como acompanhar o faturamento do MEI e o que acontece ao passar do limite, com exemplos práticos e fontes oficiais.
+- [CLT ou PJ: Como Comparar Propostas | ContaCerta](https://www.builtbyumer.tech/guias/guia-clt-ou-pj/): 13º, férias, FGTS, benefícios e impostos: a conta completa para decidir entre CLT e PJ/MEI, com exemplos práticos, tabelas de 2026 e fontes oficiais.
+- [SAC ou PRICE: Qual Sai Mais Barato? | ContaCerta](https://www.builtbyumer.tech/guias/guia-sac-ou-price/): Diferenças de parcela, juros totais e CET para escolher entre SAC e PRICE em imóvel ou veículo, com exemplos práticos, tabelas e fontes oficiais.
+- [CDB ou Poupança: Onde Rende Mais? | ContaCerta](https://www.builtbyumer.tech/guias/guia-cdb-ou-poupanca/): IR regressivo do CDB, rendimento da poupança e o papel do CDI e da Selic na sua decisão, com exemplos práticos, tabelas de 2026 e fontes oficiais.
+- [Horas Extras: 50%, 100% e Reflexo no DSR | ContaCerta](https://www.builtbyumer.tech/guias/guia-horas-extras/): Como calcular o valor da hora, os adicionais de 50% e 100% e o descanso semanal remunerado, com exemplos práticos, tabelas de 2026 e fontes oficiais.
 
-Resultados são estimativas informativas; tabelas oficiais de INSS/IRRF/FGTS/MEI são citadas em cada página.
+## Institucional
+- [Sobre o ContaCerta Brasil | ContaCerta](https://www.builtbyumer.tech/sobre/): Conheça o ContaCerta Brasil: calculadoras gratuitas em português para CLT, MEI, PJ e quem financia ou investe, com fórmulas e tabelas citadas.
+- [Privacidade e LGPD | ContaCerta Brasil](https://www.builtbyumer.tech/privacidade/): As calculadoras rodam no seu navegador: valores digitados não são enviados nem armazenados por nós. Veja como tratamos cookies conforme a LGPD.
+- [Termos de Uso | ContaCerta Brasil](https://www.builtbyumer.tech/termos/): Ferramentas gratuitas e informativas: resultados são estimativas pelas regras e tabelas citadas e podem diferir de holerites e contratos reais.
+- [Contato do ContaCerta Brasil | ContaCerta](https://www.builtbyumer.tech/contato/): Encontrou erro de cálculo ou tabela desatualizada? Envie a ferramenta, os valores usados e o resultado esperado para personal.umer14@gmail.com.
+- [Política de Cookies e LGPD | ContaCerta](https://www.builtbyumer.tech/politica-de-cookies/): Saiba quais cookies o ContaCerta Brasil usa, para que servem as categorias essenciais, de publicidade e medição, e como mudar seu consentimento.
+
+## Arquivos para máquinas
+- [Sitemap XML](https://www.builtbyumer.tech/sitemap.xml): todas as 35 páginas públicas do ContaCerta Brasil.
+- [robots.txt](https://www.builtbyumer.tech/robots.txt): crawlers de busca e de IA explicitamente permitidos.
