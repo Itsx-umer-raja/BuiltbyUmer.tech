@@ -1,0 +1,30 @@
+# ContaCerta Brasil
+
+> Calculadoras gratuitas em português brasileiro (pt-BR), atualizadas para 2026, executadas no navegador do visitante.
+
+## Ferramentas
+- [Calculadora de Salário Líquido 2026](https://www.builtbyumer.tech/calculadora-salario-liquido/): Calcule seu salário líquido CLT em 2026 com INSS progressivo, IRRF e a redução da Lei 15.270/2025 (isenção até R$ 5.000). Grátis, sem cadastro, dados só no seu navegador.
+- [Calculadora de Rescisão Trabalhista](https://www.builtbyumer.tech/calculadora-rescisao-trabalhista/): Estime sua rescisão: saldo de salário, aviso prévio, 13º proporcional, férias + 1/3 e multa de 40% do FGTS. Demissão sem justa causa, pedido de demissão ou acordo.
+- [Calculadora de Férias + 1/3 Constitucional](https://www.builtbyumer.tech/calculadora-ferias/): Calcule quanto você recebe nas férias: salário dos dias de descanso, terço constitucional, abono pecuniário (venda de 10 dias) e descontos estimados.
+- [Calculadora do 13º Salário](https://www.builtbyumer.tech/calculadora-decimo-terceiro/): Calcule o 13º salário proporcional, a 1ª parcela (sem descontos) e a 2ª parcela com INSS e IRRF de 2026.
+- [Calculadora FGTS e Saque-Aniversário](https://www.builtbyumer.tech/calculadora-fgts-saque-aniversario/): Veja quanto você pode sacar por ano no saque-aniversário do FGTS pela tabela oficial da Lei 8.036/1990, e estime a multa de 40% em demissão sem justa causa.
+- [Calculadora DAS MEI e Limite de Faturamento 2026](https://www.builtbyumer.tech/calculadora-das-mei/): Valor do DAS MEI em 2026 por atividade (R$ 82,05 a R$ 87,05), limite de faturamento de R$ 81.000 e quanto ainda falta para estourar o teto.
+- [CLT ou PJ/MEI? Comparador de Propostas](https://www.builtbyumer.tech/calculadora-clt-ou-pj/): Compare uma proposta CLT com PJ/MEI incluindo 13º, férias + 1/3, FGTS e benefícios, e descubra o valor PJ mínimo para empatar.
+- [Simulador de Financiamento SAC e PRICE com CET](https://www.builtbyumer.tech/simulador-financiamento-sac-price/): Compare SAC e PRICE: primeira e última parcela, total de juros e o Custo Efetivo Total (CET) com taxas e seguros. Para imóvel, veículo ou empréstimo.
+- [Juros Compostos: CDB x Poupança](https://www.builtbyumer.tech/calculadora-juros-compostos-cdb-poupanca/): Simule juros compostos com aportes mensais e compare CDB (com IR regressivo) e poupança (isenta) no mesmo período.
+- [Gerador de QR Code Pix Grátis](https://www.builtbyumer.tech/gerador-qr-code-pix/): Crie um QR Code Pix estático com valor e identificador, direto no navegador. Nada é enviado para servidor. Copie também o código copia e cola.
+- [Gerador de Currículo Simples e Grátis](https://www.builtbyumer.tech/gerador-de-curriculo/): Monte um currículo limpo em minutos, visualize na hora e imprima ou salve em PDF pelo navegador. Sem cadastro e sem enviar seus dados.
+- [Calculadora de Horas Extras 50% e 100%](https://www.builtbyumer.tech/calculadora-horas-extras/): Calcule horas extras com adicional de 50% ou 100%, reflexo no DSR e valor da hora normal pela jornada mensal. Grátis e atualizado para 2026.
+- [Calculadora de Porcentagem Online](https://www.builtbyumer.tech/calculadora-porcentagem/): Calcule porcentagem de um valor, desconto, aumento, variação percentual e quanto um número representa de outro. Rápido e grátis.
+- [Calculadora INSS 2026 — Tabela Progressiva](https://www.builtbyumer.tech/calculadora-inss/): Calcule o desconto do INSS em 2026 pela tabela progressiva oficial: alíquotas de 7,5% a 14% e teto de R$ 8.475,55.
+
+## Categorias
+- [Calculadoras Trabalhistas CLT](https://www.builtbyumer.tech/trabalhista/): Salário líquido, rescisão, férias, 13º e FGTS com as tabelas de 2026.
+- [MEI e PJ](https://www.builtbyumer.tech/mei-e-pj/): DAS, limite de faturamento e a comparação CLT x PJ para decidir com números.
+- [Finanças Pessoais](https://www.builtbyumer.tech/financas/): Financiamento SAC/PRICE com CET e juros compostos CDB x poupança.
+- [Utilidades Grátis](https://www.builtbyumer.tech/utilidades/): QR Code Pix e currículo, gerados 100% no seu navegador.
+
+## Guias
+- [Guias completos](https://www.builtbyumer.tech/guias/)
+
+Resultados são estimativas informativas; tabelas oficiais de INSS/IRRF/FGTS/MEI são citadas em cada página.
