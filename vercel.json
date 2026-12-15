@@ -1,0 +1,28 @@
+{
+  "rewrites": [
+    {
+      "source": "/assets/og.png",
+      "destination": "/api/bin?f=og.png"
+    },
+    {
+      "source": "/assets/favicon-192.png",
+      "destination": "/api/bin?f=favicon-192.png"
+    },
+    {
+      "source": "/assets/favicon-512.png",
+      "destination": "/api/bin?f=favicon-512.png"
+    },
+    {
+      "source": "/assets/apple-touch-icon.png",
+      "destination": "/api/bin?f=apple-touch-icon.png"
+    },
+    {
+      "source": "/assets/hero-emerald-poster.jpg",
+      "destination": "/api/bin?f=hero-emerald-poster.jpg"
+    },
+    {
+      "source": "/assets/hero-emerald-grid.mp4",
+      "destination": "/api/bin?f=hero-emerald-grid.mp4"
+    }
+  ]
+}
