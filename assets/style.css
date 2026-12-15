@@ -614,3 +614,16 @@ main section{content-visibility:auto;contain-intrinsic-size:auto 600px}
  .ticker-track,.chip,.stat-pill{animation:none!important}
 }
 @media(prefers-reduced-motion:reduce){body{background-attachment:scroll}}
+
+/* v13 contrast fix: page titles/leads sit on the dark hero band */
+main .crumbs,main .crumbs a{color:#c7d2fe}
+main h1{color:#fff;-webkit-text-fill-color:#fff;background:none}
+main .lead{color:#e2e8f0}
+
+/* v15 hero new-tools chips */
+.hero-new{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0 4px;position:relative;z-index:2;max-width:100%}
+.hero-new-label{font-size:.8rem;font-weight:800;letter-spacing:.04em;color:#fde68a;text-transform:uppercase}
+.hero-new a{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:700;font-size:.88rem;text-decoration:none;transition:transform .18s ease,background .18s ease;max-width:100%}
+.hero-new a:hover,.hero-new a:focus-visible{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+@media(max-width:640px){.hero-new{gap:7px}.hero-new a{padding:8px 12px;font-size:.84rem}}
+@media (prefers-reduced-motion:reduce){.hero-new a{transition:none}.hero-new a:hover{transform:none}}

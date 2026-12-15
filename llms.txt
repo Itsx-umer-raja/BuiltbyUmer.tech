@@ -18,6 +18,10 @@
 - [Calculadora de Porcentagem Online](https://www.builtbyumer.tech/calculadora-porcentagem/): Calcule porcentagem de um valor, desconto, aumento, variação percentual e quanto um número representa de outro. Rápido e grátis.
 - [Calculadora INSS 2026 — Tabela Progressiva](https://www.builtbyumer.tech/calculadora-inss/): Calcule o desconto do INSS em 2026 pela tabela progressiva oficial: alíquotas de 7,5% a 14% e teto de R$ 8.475,55.
 
+- [Juntar e Comprimir PDF Grátis](https://www.builtbyumer.tech/juntar-e-comprimir-pdf/): Una vários PDFs ou comprima um PDF no navegador, sem enviar arquivos para servidor.
+- [Comprimir e Converter Imagem Grátis](https://www.builtbyumer.tech/comprimir-imagem/): Comprima, redimensione e converta JPG, PNG e WebP no navegador, sem enviar fotos.
+- [Política de Cookies](https://www.builtbyumer.tech/politica-de-cookies/): Categorias de cookies, consentimento LGPD e como alterar preferências.
+
 ## Categorias
 - [Calculadoras Trabalhistas CLT](https://www.builtbyumer.tech/trabalhista/): Salário líquido, rescisão, férias, 13º e FGTS com as tabelas de 2026.
 - [MEI e PJ](https://www.builtbyumer.tech/mei-e-pj/): DAS, limite de faturamento e a comparação CLT x PJ para decidir com números.
