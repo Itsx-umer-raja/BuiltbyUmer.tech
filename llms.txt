@@ -34,3 +34,6 @@
 - [Percentage and Grades: How Marks Convert to Results](https://www.builtbyumer.tech/guides/percentage-and-grade-guide/): Obtained marks, total marks, percentage and letter grades explained.
 - [The 75% Attendance Rule: How Many Classes Can You Miss?](https://www.builtbyumer.tech/guides/attendance-75-percent-guide/): Attendance percentage, safe misses and recovery classes explained.
 - [Choosing a Colour Palette for Your Brand](https://www.builtbyumer.tech/guides/colour-palette-for-brand/): Simple rules for colours that work together.
+
+- [Unit Converter — km to Miles, kg to Pounds](https://www.builtbyumer.tech/unit-converter/): Free unit converter for length, weight and volume: km to miles, kg to pounds, feet to cm and litres to gallons. Instant, no sign-up.
+- [Days Between Dates — Working Days Counter](https://www.builtbyumer.tech/days-between-dates/): Free days between dates calculator: count total days, working days and weeks between any two dates instantly. No sign-up.

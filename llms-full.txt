@@ -85,3 +85,6 @@ Calculate exact age in years, months and days, and days between two dates. Pick 
 
 ## Colour Palette Generator
 Generate harmonious colour palettes with hex codes. Press generate for a new palette, click any colour to copy its hex code for your design.
+
+- [Unit Converter — km to Miles, kg to Pounds](https://www.builtbyumer.tech/unit-converter/): Free unit converter for length, weight and volume: km to miles, kg to pounds, feet to cm and litres to gallons. Instant, no sign-up.
+- [Days Between Dates — Working Days Counter](https://www.builtbyumer.tech/days-between-dates/): Free days between dates calculator: count total days, working days and weeks between any two dates instantly. No sign-up.
