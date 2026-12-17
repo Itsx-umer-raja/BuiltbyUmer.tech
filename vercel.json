@@ -1,28 +1,363 @@
 {
-  "rewrites": [
+  "redirects": [
     {
-      "source": "/assets/og.png",
-      "destination": "/api/bin?f=og.png"
+      "source": "/calculadora-clt-ou-pj",
+      "destination": "/",
+      "permanent": true
     },
     {
-      "source": "/assets/favicon-192.png",
-      "destination": "/api/bin?f=favicon-192.png"
+      "source": "/calculadora-clt-ou-pj/",
+      "destination": "/",
+      "permanent": true
     },
     {
-      "source": "/assets/favicon-512.png",
-      "destination": "/api/bin?f=favicon-512.png"
+      "source": "/calculadora-das-mei",
+      "destination": "/",
+      "permanent": true
     },
     {
-      "source": "/assets/apple-touch-icon.png",
-      "destination": "/api/bin?f=apple-touch-icon.png"
+      "source": "/calculadora-das-mei/",
+      "destination": "/",
+      "permanent": true
     },
     {
-      "source": "/assets/hero-emerald-poster.jpg",
-      "destination": "/api/bin?f=hero-emerald-poster.jpg"
+      "source": "/calculadora-decimo-terceiro",
+      "destination": "/",
+      "permanent": true
     },
     {
-      "source": "/assets/hero-emerald-grid.mp4",
-      "destination": "/api/bin?f=hero-emerald-grid.mp4"
+      "source": "/calculadora-decimo-terceiro/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-ferias",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-ferias/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-fgts-saque-aniversario",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-fgts-saque-aniversario/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-horas-extras",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-horas-extras/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-inss",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-inss/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-juros-compostos-cdb-poupanca",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-juros-compostos-cdb-poupanca/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-porcentagem",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-porcentagem/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-rescisao-trabalhista",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-rescisao-trabalhista/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-salario-liquido",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/calculadora-salario-liquido/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/comprimir-imagem",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/comprimir-imagem/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contato",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contato/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/financas",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/financas/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/gerador-de-curriculo",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/gerador-de-curriculo/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/gerador-qr-code-pix",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/gerador-qr-code-pix/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-cdb-ou-poupanca",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-cdb-ou-poupanca/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-clt-ou-pj",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-clt-ou-pj/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-horas-extras",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-horas-extras/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-mei-limite-faturamento",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-mei-limite-faturamento/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-rescisao-sem-justa-causa",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-rescisao-sem-justa-causa/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-sac-ou-price",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-sac-ou-price/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-salario-liquido-2026",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-salario-liquido-2026/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-saque-aniversario-vale-a-pena",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/guia-saque-aniversario-vale-a-pena/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/guias/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/juntar-e-comprimir-pdf",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/juntar-e-comprimir-pdf/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/mei-e-pj",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/mei-e-pj/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/politica-de-cookies",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/politica-de-cookies/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/privacidade",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/privacidade/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/simulador-financiamento-sac-price",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/simulador-financiamento-sac-price/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sobre",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/sobre/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/termos",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/termos/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/trabalhista",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/trabalhista/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/utilidades",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/utilidades/",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
     }
   ]
 }

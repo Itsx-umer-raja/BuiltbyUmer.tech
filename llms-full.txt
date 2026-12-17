@@ -1,0 +1,60 @@
+# Built by Umer Tools
+
+> Free everyday browser tools by Umer Raja: word counter, case converter, caption and hashtag tools, image compressor, QR generator, password generator and colour palettes. Tools run locally; no sign-up, no uploads.
+
+## Tools
+- [Word & Character Counter](https://www.builtbyumer.tech/word-counter/): Count words, characters, sentences and reading time instantly.
+- [Case Converter](https://www.builtbyumer.tech/case-converter/): Convert text to UPPERCASE, lowercase, Title Case, Sentence case and more.
+- [Remove Duplicate Lines](https://www.builtbyumer.tech/remove-duplicate-lines/): Remove repeated lines from any list in one click.
+- [Sort Lines A–Z](https://www.builtbyumer.tech/sort-lines/): Sort list lines alphabetically, reverse them or shuffle them.
+- [Caption Line Break Generator](https://www.builtbyumer.tech/caption-line-breaks/): Add clean line breaks to Instagram and TikTok captions.
+- [Hashtag Cleaner](https://www.builtbyumer.tech/hashtag-cleaner/): Clean, deduplicate and format hashtags for social posts.
+- [URL Slug Generator](https://www.builtbyumer.tech/slug-generator/): Turn any title into a clean, SEO-friendly URL slug.
+- [Image Resizer & Compressor](https://www.builtbyumer.tech/image-resizer-compressor/): Resize and compress JPG, PNG and WebP images in your browser.
+- [QR Code Generator](https://www.builtbyumer.tech/qr-code-generator/): Create a QR code for a link or text and download it as PNG.
+- [Strong Password Generator](https://www.builtbyumer.tech/password-generator/): Generate strong random passwords on your device.
+- [Colour Palette Generator](https://www.builtbyumer.tech/color-palette-generator/): Generate harmonious colour palettes with hex codes.
+
+## Guides
+- [How Many Words Is That? A Practical Counting Guide](https://www.builtbyumer.tech/guides/how-many-words-in-an-essay/): Reading time, page length and platform character limits explained simply.
+- [Instagram Caption Formatting That Actually Works](https://www.builtbyumer.tech/guides/instagram-caption-formatting/): Line breaks, hashtag placement and readable captions.
+- [Compress Images Without Losing Quality](https://www.builtbyumer.tech/guides/compress-images-without-losing-quality/): Resize first, choose quality wisely and pick the right format.
+- [Character Limits for X, Instagram, TikTok and LinkedIn](https://www.builtbyumer.tech/guides/character-limits-social-media/): Exact limits and how to check your post before publishing.
+- [How to Make a QR Code for Your Shop or Menu](https://www.builtbyumer.tech/guides/how-to-make-qr-code-for-shop/): Free QR codes for payments, menus and reviews, step by step.
+- [How to Create a Strong Password You Can Remember](https://www.builtbyumer.tech/guides/strong-password-guide/): Length, uniqueness and password managers explained simply.
+- [Remove Duplicate Lines From Excel and CSV Lists](https://www.builtbyumer.tech/guides/remove-duplicate-lines-excel/): Clean mailing lists and product lists without formulas.
+- [URL Slugs for SEO: Short, Clean and Readable](https://www.builtbyumer.tech/guides/url-slug-seo-guide/): How slugs affect clicks and how to write good ones.
+- [Choosing a Colour Palette for Your Brand](https://www.builtbyumer.tech/guides/colour-palette-for-brand/): Simple rules for colours that work together.
+
+## Word & Character Counter
+Count words, characters, sentences and reading time instantly. Paste or type your text and the counts update as you write. Nothing is uploaded: counting happens in your browser.
+
+## Case Converter
+Convert text to UPPERCASE, lowercase, Title Case, Sentence case and more. Paste text, choose a case style, then copy the result. Useful for headings, captions and documents.
+
+## Remove Duplicate Lines
+Remove repeated lines from any list in one click. Paste a list with one item per line. The first copy of each line is kept and repeats are removed.
+
+## Sort Lines A–Z
+Sort list lines alphabetically, reverse them or shuffle them. Paste your list, choose A to Z, Z to A or shuffle, and copy the sorted result.
+
+## Caption Line Break Generator
+Add clean line breaks to Instagram and TikTok captions. Write your caption with blank lines where you want breaks. The tool adds invisible spacing so platforms keep your formatting.
+
+## Hashtag Cleaner
+Clean, deduplicate and format hashtags for social posts. Paste messy hashtags with commas or spaces. The tool removes duplicates and invalid characters and formats them ready to copy.
+
+## URL Slug Generator
+Turn any title into a clean, SEO-friendly URL slug. Type a page or blog title and get a lowercase, hyphenated slug with accents and symbols removed.
+
+## Image Resizer & Compressor
+Resize and compress JPG, PNG and WebP images in your browser. Choose an image, set the width and quality, then download the smaller file. Your image never leaves your device.
+
+## QR Code Generator
+Create a QR code for a link or text and download it as PNG. Enter a URL or short text, generate the code, then download it for posters, menus or profiles.
+
+## Strong Password Generator
+Generate strong random passwords on your device. Choose length and character types. Passwords are generated locally with your browser crypto and are never sent anywhere.
+
+## Colour Palette Generator
+Generate harmonious colour palettes with hex codes. Press generate for a new palette, click any colour to copy its hex code for your design.
