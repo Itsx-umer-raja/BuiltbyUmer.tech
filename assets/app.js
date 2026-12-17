@@ -23,6 +23,23 @@ if(tool){
   if(a==='copy')copyText(out.textContent||v,b);
   if(a==='clear'){inp.value='';out.textContent='';run()}
  });
+
+ if(['cgpa','gpa'].includes(tool)){const calc=()=>{let pts=0,cr=0;$('#inp').value.split('\n').forEach(l=>{let m=l.match(/([\d.]+)\s*[, ]\s*([\d.]+)/);if(m){pts+=parseFloat(m[1])*parseFloat(m[2]);cr+=parseFloat(m[2])}});let g=cr?pts/cr:0,msg=`${tool.toUpperCase()}: ${g.toFixed(2)}\nTotal credit hours: ${cr}\nTotal grade points: ${pts.toFixed(2)}`;
+   if(tool==='cgpa'){let pc=parseFloat($('#pcgpa').value),ph=parseFloat($('#phours').value);if(pc>0&&ph>0){let nc=(pc*ph+pts)/(ph+cr);msg+=`\nPrevious CGPA: ${pc} (${ph} credit hours)\nNew cumulative CGPA: ${nc.toFixed(2)}`}}
+   out.textContent=cr?msg:'Enter subjects as grade point, credit hours — one per line.'};$('#inp').addEventListener('input',calc);$$('input').forEach(i=>i.addEventListener('input',calc));calc()}
+ if(tool==='percentage'){const calc=()=>{let o=parseFloat($('#obt').value),t=parseFloat($('#tot').value),a=parseFloat($('#from').value),b=parseFloat($('#to').value),lines=[];
+   if(t>0)lines.push(`Result: ${o} / ${t} = ${(o/t*100).toFixed(2)}%`);
+   if(a)lines.push(`Change from ${a} to ${b}: ${(((b-a)/Math.abs(a))*100).toFixed(2)}% (${b>=a?'increase':'decrease'})`);
+   out.textContent=lines.join('\n')||'Enter values above.'};$$('input').forEach(i=>i.addEventListener('input',calc));calc()}
+ if(tool==='grade'){const calc=()=>{let o=parseFloat($('#obt').value),t=parseFloat($('#tot').value);if(!(t>0)){out.textContent='Enter obtained and total marks.';return}let pc=o/t*100,g=pc>=90?'A+':pc>=80?'A':pc>=70?'B':pc>=60?'C':pc>=50?'D':pc>=40?'E':'F';
+   out.textContent=`Percentage: ${pc.toFixed(2)}%\nGrade: ${g}\nMarks: ${o} / ${t}\nResult: ${pc>=40?'Pass':'Fail'} (40% pass mark — check your institution rule)`};$$('input').forEach(i=>i.addEventListener('input',calc));calc()}
+ if(tool==='attendance'){const calc=()=>{let a=parseFloat($('#att').value),t=parseFloat($('#tot').value),tg=parseFloat($('#target').value)||75;if(!(t>0)){out.textContent='Enter attended and total classes.';return}let pc=a/t*100,msg=`Attendance: ${pc.toFixed(2)}% (${a} / ${t} classes)\nTarget: ${tg}%`;
+   if(pc>=tg){let miss=Math.floor(a/(tg/100)-t);msg+=`\nYou can miss ${Math.max(0,miss)} more class(es) and stay at or above ${tg}%.`}
+   else{let need=Math.ceil((tg/100*t-a)/(1-tg/100));msg+=`\nAttend the next ${need} class(es) in a row to reach ${tg}%.`}
+   out.textContent=msg};$$('input').forEach(i=>i.addEventListener('input',calc));calc()}
+ if(tool==='age'){const calc=()=>{let d1=$('#dob').value,d2=$('#end').value;if(!d1){out.textContent='Pick a date of birth / start date.';return}let s=new Date(d1+'T00:00:00'),e=d2?new Date(d2+'T00:00:00'):new Date();e.setHours(0,0,0,0);
+   let days=Math.round((e-s)/864e5),y=e.getFullYear()-s.getFullYear(),m=e.getMonth()-s.getMonth(),dd=e.getDate()-s.getDate();if(dd<0){m--;dd+=new Date(e.getFullYear(),e.getMonth(),0).getDate()}if(m<0){y--;m+=12}
+   out.textContent=days<0?'End date is before start date.':`Age / duration: ${y} years, ${m} months, ${dd} days\nTotal days: ${days.toLocaleString()}\nTotal weeks: ${(days/7).toFixed(1)}\nTotal months: ${(days/30.44).toFixed(1)}`};$$('input').forEach(i=>i.addEventListener('input',calc));calc()}
  if(tool==='password'){const gen=()=>{let len=+$('#len').value,sets='abcdefghjkmnpqrstuvwxyz';if($('#up').checked)sets+='ABCDEFGHJKMNPQRSTUVWXYZ';if($('#num').checked)sets+='23456789';if($('#sym').checked)sets+='!@#$%^&*()-_=+';let arr=new Uint32Array(len);crypto.getRandomValues(arr);out.textContent=[...arr].map(n=>sets[n%sets.length]).join('')};$('#gen').onclick=gen;gen()}
  if(tool==='palette'){const gen=()=>{let h=Math.floor(Math.random()*360);$('#sw').innerHTML=[0,40,80,180,220].map((d,i)=>{let c=`hsl(${(h+d)%360} ${55+i*8}% ${32+i*11}%)`;return `<button class="sw" style="background:${c}" data-c="${c}">${c}</button>`}).join('');$$('.sw').forEach(s=>s.onclick=()=>copyText(s.dataset.c,s))};$('#gen').onclick=gen;gen()}
  if(tool==='qr'){let q;$('#gen').onclick=()=>{let v=$('#inp').value.trim()||'https://www.builtbyumer.tech';$('#qrbox').innerHTML='';q=new QRCode($('#qrbox'),{text:v,width:256,height:256,correctLevel:QRCode.CorrectLevel.M});setTimeout(()=>{let img=$('#qrbox img');if(img)$('#dl').href=img.src},300)};$('#gen').click()}

@@ -1,6 +1,6 @@
 # Built by Umer Tools
 
-> Free everyday browser tools by Umer Raja: word counter, case converter, caption and hashtag tools, image compressor, QR generator, password generator and colour palettes. Tools run locally; no sign-up, no uploads.
+> Free everyday browser tools by Umer Raja: CGPA, GPA, percentage, grade, attendance and age calculators, word counter, case converter, caption and hashtag tools, image compressor, QR generator, password generator and colour palettes. Tools run locally; no sign-up, no uploads.
 
 ## Tools
 - [Word & Character Counter](https://www.builtbyumer.tech/word-counter/): Count words, characters, sentences and reading time instantly.
@@ -13,6 +13,12 @@
 - [Image Resizer & Compressor](https://www.builtbyumer.tech/image-resizer-compressor/): Resize and compress JPG, PNG and WebP images in your browser.
 - [QR Code Generator](https://www.builtbyumer.tech/qr-code-generator/): Create a QR code for a link or text and download it as PNG.
 - [Strong Password Generator](https://www.builtbyumer.tech/password-generator/): Generate strong random passwords on your device.
+- [CGPA Calculator](https://www.builtbyumer.tech/cgpa-calculator/): Calculate your cumulative GPA from grade points and credit hours, including previous semesters.
+- [GPA Calculator](https://www.builtbyumer.tech/gpa-calculator/): Calculate semester GPA from subject grade points and credit hours.
+- [Percentage Calculator](https://www.builtbyumer.tech/percentage-calculator/): Find percentage of marks, percentage of a number, and percentage increase or decrease.
+- [Grade Calculator](https://www.builtbyumer.tech/grade-calculator/): Convert marks into percentage and letter grade instantly.
+- [Attendance Calculator](https://www.builtbyumer.tech/attendance-calculator/): Check attendance percentage and how many classes you need or can miss.
+- [Age & Date Calculator](https://www.builtbyumer.tech/age-calculator/): Calculate exact age in years, months and days, and days between two dates.
 - [Colour Palette Generator](https://www.builtbyumer.tech/color-palette-generator/): Generate harmonious colour palettes with hex codes.
 
 ## Guides
@@ -24,6 +30,9 @@
 - [How to Create a Strong Password You Can Remember](https://www.builtbyumer.tech/guides/strong-password-guide/): Length, uniqueness and password managers explained simply.
 - [Remove Duplicate Lines From Excel and CSV Lists](https://www.builtbyumer.tech/guides/remove-duplicate-lines-excel/): Clean mailing lists and product lists without formulas.
 - [URL Slugs for SEO: Short, Clean and Readable](https://www.builtbyumer.tech/guides/url-slug-seo-guide/): How slugs affect clicks and how to write good ones.
+- [How to Calculate CGPA and GPA Step by Step](https://www.builtbyumer.tech/guides/how-to-calculate-cgpa/): Grade points, credit hours and cumulative CGPA explained with examples.
+- [Percentage and Grades: How Marks Convert to Results](https://www.builtbyumer.tech/guides/percentage-and-grade-guide/): Obtained marks, total marks, percentage and letter grades explained.
+- [The 75% Attendance Rule: How Many Classes Can You Miss?](https://www.builtbyumer.tech/guides/attendance-75-percent-guide/): Attendance percentage, safe misses and recovery classes explained.
 - [Choosing a Colour Palette for Your Brand](https://www.builtbyumer.tech/guides/colour-palette-for-brand/): Simple rules for colours that work together.
 
 ## Word & Character Counter
@@ -55,6 +64,24 @@ Create a QR code for a link or text and download it as PNG. Enter a URL or short
 
 ## Strong Password Generator
 Generate strong random passwords on your device. Choose length and character types. Passwords are generated locally with your browser crypto and are never sent anywhere.
+
+## CGPA Calculator
+Calculate your cumulative GPA from grade points and credit hours, including previous semesters. Enter one subject per line as grade point, credit hours (for example 3.7, 3). Add your previous CGPA and completed credit hours to get the new cumulative CGPA.
+
+## GPA Calculator
+Calculate semester GPA from subject grade points and credit hours. Enter one subject per line as grade point, credit hours. The calculator multiplies each grade point by its credit hours and divides by total credit hours.
+
+## Percentage Calculator
+Find percentage of marks, percentage of a number, and percentage increase or decrease. Enter obtained and total marks for a result percentage, or use the increase/decrease fields for prices, marks and growth.
+
+## Grade Calculator
+Convert marks into percentage and letter grade instantly. Enter obtained and total marks. You get the percentage, letter grade and a plain result summary to share or save.
+
+## Attendance Calculator
+Check attendance percentage and how many classes you need or can miss. Enter classes attended and total classes, set your target (usually 75%), and see exactly how many more classes you must attend or can safely miss.
+
+## Age & Date Calculator
+Calculate exact age in years, months and days, and days between two dates. Pick a date of birth to get exact age today, or choose two dates to count the days, weeks and months between them.
 
 ## Colour Palette Generator
 Generate harmonious colour palettes with hex codes. Press generate for a new palette, click any colour to copy its hex code for your design.
