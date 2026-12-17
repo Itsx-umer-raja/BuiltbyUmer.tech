@@ -37,3 +37,19 @@
 
 - [Unit Converter — km to Miles, kg to Pounds](https://www.builtbyumer.tech/unit-converter/): Free unit converter for length, weight and volume: km to miles, kg to pounds, feet to cm and litres to gallons. Instant, no sign-up.
 - [Days Between Dates — Working Days Counter](https://www.builtbyumer.tech/days-between-dates/): Free days between dates calculator: count total days, working days and weeks between any two dates instantly. No sign-up.
+- [WhatsApp QR Code Generator](https://www.builtbyumer.tech/whatsapp-qr-code-generator/): Create a free WhatsApp QR code in seconds. Customers scan and chat with you instantly, with a pre-filled message. No sign-up, download PNG.
+- [QR Code Scanner Online](https://www.builtbyumer.tech/qr-code-scanner-online/): Scan any QR code online with your camera or by uploading an image. Free QR scanner, no app to install, works on phone and computer.
+- [Barcode Scanner Online](https://www.builtbyumer.tech/barcode-scanner-online/): Scan EAN, UPC, Code 128 and other barcodes online with camera or image upload. Free barcode scanner, no app, works on phone and PC.
+- [Barcode Generator](https://www.builtbyumer.tech/barcode-generator/): Create free barcodes online: EAN-13, UPC-A, Code 128, Code 39. Download print-ready PNG or SVG for products, labels and inventory.
+- [Calendar Maker](https://www.builtbyumer.tech/calendar-maker/): Make a free printable calendar for any month or full year. Clean Monday-first layout, today highlighted, print or save as PDF in one click.
+- [Quotation Generator](https://www.builtbyumer.tech/quotation-generator/): Create a professional quotation online in minutes: items, quantities, discount and tax with automatic totals. Print or save as PDF, free.
+- [Invoice Generator](https://www.builtbyumer.tech/invoice-generator/): Create a professional invoice online free: items, quantities, discount and tax with automatic totals. Print or save as PDF, no sign-up.
+- [HTML Previewer](https://www.builtbyumer.tech/html-previewer/): Write HTML and see the live preview instantly. Free online HTML previewer/editor with download, perfect for testing snippets and learning.
+- [Extra Space Remover](https://www.builtbyumer.tech/extra-space-remover/): Remove extra spaces, blank lines and messy formatting from text instantly. Free online space remover for essays, captions and data lists.
+- [CIDR Calculator](https://www.builtbyumer.tech/cidr-calculator/): Free CIDR calculator: enter 192.168.1.10/24 and get network, broadcast, subnet mask, usable hosts and IP range instantly. No sign-up.
+- [IP Range Calculator](https://www.builtbyumer.tech/ip-range-calculator/): Calculate how many IP addresses are in a range and the smallest CIDR block covering it. Free IP range calculator, instant, no sign-up.
+- [IP Address Lookup (IPv4 & IPv6)](https://www.builtbyumer.tech/ip-lookup/): Look up any IPv4 or IPv6 address: country, city, ISP, ASN and timezone. Free IP lookup tool, or check your own public IP instantly.
+- [ASN Lookup](https://www.builtbyumer.tech/asn-lookup/): Look up any ASN to see the network name, organisation and registry status. Free ASN lookup using public RDAP data, no sign-up needed.
+- [What Is My ISP? — ISP Lookup](https://www.builtbyumer.tech/isp-lookup/): Find your internet service provider instantly: your public IP, ISP name, ASN and location. Free ISP lookup, no sign-up, works on any device.
+- [IP Geolocation Lookup](https://www.builtbyumer.tech/ip-geolocation/): Geolocate any IP address: country, region, city, coordinates, ISP and timezone. Free IP geolocation tool with map-ready coordinates.
+- [WHOIS Lookup](https://www.builtbyumer.tech/whois-lookup/): Free WHOIS lookup for any domain or IP: registrar, status, nameservers, creation and expiry dates from public RDAP records. No sign-up.
